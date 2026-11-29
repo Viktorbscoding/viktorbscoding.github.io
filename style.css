@@ -1,0 +1,33 @@
+body {
+    background-color: rgb(156, 25, 25);
+    font-family: sans-serif;
+    color: white;
+}
+
+.box{
+    border: 2px solid silver;
+    border-radius: 12px;
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    width: 60%;
+    margin: 20px auto;
+    color: rgb(156, 25, 25);
+    border-style: dotted;
+    
+}
+
+#flexbox{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 2rem;
+}
+
+.box:hover{
+    background-color: silver;
+}
+
+.box:active{
+    background-color: darkgreen;
+}
