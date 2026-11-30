@@ -10,28 +10,28 @@
 
 </head>
 
-<body>
-    <h1>klang</h1>
-    <p>5 sounds. 5 ways to play them.</p>
+<body class="body">
+    <h1 id="title">Try NOT to laugh!</h1>
+    <p class="headlinetext">5 laughs. 5 ways to play them.</p>
 
     <div id="flexbox">
         <div id="drum" class="box">
-            <h2>Drum</h2>
+            <h2>Cartoon Giggle 💩</h2>
             <p>Click</p>
         </div>
 
         <div id="bell" class="box">
-            <h2>Bell</h2>
+            <h2>Instructor who? 🧑‍🏫</h2>
             <p>Double click</p>
         </div>
 
         <div id="whoosh" class="box">
-            <h2>Whoosh</h2>
+            <h2>Evil Laugh 😈</h2>
             <p>Hover</p>
         </div>
 
         <div id="bass" class="box">
-            <h2>Who is this? 😈</h2>
+            <h2>Who is this? 👀</h2>
             <p>Press 'v'</p>
         </div>
 
@@ -41,31 +41,16 @@
         </div>
     </div>
 
+    <div class="recorder">
+        <p class="headlinetext">Try to record your own laugh here!</p>
 
-<div class="recorder">
-    <h2>Try to record your own laugh here!</h2>
-
-    <button id="recordButton">Start recording</button>
-    <button id="stopButton" disabled>Stop recording</button>
-
-    <h3>Your recordings:</h3>
-    <div id="recordings"></div>
-</div>
-
-    <!-- <div id="recording">
-        <h2>Try to record your own combination of laughs here.</h2>
-        <button id="startRecord">Record</button>
-        <button id="stopRecord" disabled>Stop</button>
-        <h3>Your recordings:</h3>
-        <div id="recordings">
-
+        <div class="buttons">
+            <button id="recordButton">► Start recording</button>
+            <button id="stopButton" disabled> ◼️ Stop recording</button>
         </div>
-         <div id="tracker">
-            <audio controls src=""></audio>
-        </div>
-    </div> -->
-
-
+        <h3 id="YR">Your recordings:</h3>
+        <div id="recordings"></div>
+    </div>
 
     <script src="index.js"></script>
 </body>

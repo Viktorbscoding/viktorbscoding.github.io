@@ -9,10 +9,11 @@ let textInput = document.getElementById('input');
 
 drum.addEventListener('click', function(){
     play('sounds/mixkit-cartoon-giggle-743.wav')
+    
 });
 
 bell.addEventListener('dblclick', function(){
-    play('sounds/mixkit-females-laugh-425.wav')
+    play('sounds/christian-laugh.wav')
 });
 
 whoosh.addEventListener('mouseenter', function(){
@@ -36,7 +37,26 @@ blip.addEventListener('input', function () {
     }
 });
 
-// HJÆLP FRA CHAT :(((
+function smileys(){
+    for(let i=0;i<80;i++){
+        let smiley = document.createElement('span');
+        let santa = document.createElement('span');
+        smiley.textContent = '🤣';
+        santa.textContent = '🎅🏼';
+        smiley.classList.add('smiley');
+        smiley.style.left = Math.random() * 100 + 'vw';
+        smiley.style.top = Math.random() * 100 + 'vh';
+        smiley.style.fontSize = (20 + Math.random() * 40 ) + 'px';
+        document.body.appendChild(smiley);
+        santa.classList.add('smiley');
+        santa.style.left = Math.random() * 100 + 'vw';
+        santa.style.top = Math.random() * 100 + 'vh';
+        santa.style.fontSize = (20 + Math.random() * 40 ) + 'px';
+        document.body.appendChild(santa);
+    }
+}
+
+// HJÆLP FRA CHAT :
 
 let mediaRecorder;
 let audioChunks = [];
@@ -72,9 +92,11 @@ recordButton.addEventListener('click', async function() {
         audio.controls = true;
 
         // Add recording to HTML
+        if (audioChunks.length <= 4){
         recordings.appendChild(audio);
         recordings.appendChild(document.createElement('br'));
-
+        smileys();
+    }
     });
 
     mediaRecorder.start();

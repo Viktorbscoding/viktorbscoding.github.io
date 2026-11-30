@@ -5,7 +5,7 @@ body {
 }
 
 .box{
-    border: 2px solid silver;
+    border: 2px solid brown;
     border-radius: 12px;
     background-color: white;
     text-align: center;
@@ -13,7 +13,7 @@ body {
     width: 60%;
     margin: 20px auto;
     color: rgb(156, 25, 25);
-    border-style: dotted;
+    box-shadow: 1px 1px 30px 3px red;
     
 }
 
@@ -28,6 +28,71 @@ body {
     background-color: silver;
 }
 
+#drum:hover{
+    background-image: url("https://i.pinimg.com/originals/bc/b9/61/bcb961b67dc5ec34381372494c85c8fe.gif");
+    background-size: cover;
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
 .box:active{
     background-color: darkgreen;
+}
+
+#title{
+    text-align: center;
+    font-size: 4rem;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.headlinetext{
+    text-align: center;
+    font-style: italic;
+    font-size: 2rem;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.buttons{
+    display: flex;
+    justify-content: center;
+}
+
+#recordButton{
+    margin-right: 50px;
+    border-radius: 50px;
+    padding: 15px;
+    color: green;
+}
+
+#recordButton:disabled{
+    color: black;   
+}
+
+
+#stopButton{
+    border-radius: 50px;
+    padding: 15px;
+    color: tomato;
+}
+
+#stopButton:disabled{
+   color: black; 
+}
+
+#YR{
+    margin-top: 70px;
+    font-size: 2rem;
+}
+
+.smiley{
+    position: fixed;
+    z-index: -1;
+    pointer-events: none;
+}
+
+#recordings{
+    display: flex;
+    flex-direction: row;
+    width: max-content;
 }
